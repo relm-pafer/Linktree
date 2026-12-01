@@ -473,6 +473,15 @@ img { display: block; max-width: 100%; }
 /* ==========================================================================
    RESPONSIVE
    ========================================================================== */
+/* phones: the photo is small, so the push-in goes deeper and faster to be felt */
+@media (max-width: 759px) {
+  .hero img { animation: hero-drift-phone 20s ease-in-out infinite alternate; }
+}
+@keyframes hero-drift-phone {
+  from { transform: scale(1.02); }
+  to   { transform: scale(1.22) translate(-2%, 1.5%); }
+}
+
 @media (hover: none) {
   /* no sticky hover glitch on phones */
   .link:hover .link__label { animation: none; }
