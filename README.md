@@ -18,7 +18,7 @@ artist-links/
 Every spot to edit in `index.html` is marked with `✎ EDIT`.
 
 1. **Name:** it's set to `reggii`. To change it, find and replace `reggii` in `index.html` and `404.html`. In the `<h1>`, change both the text and the `data-text="…"` attribute, because the glitch effect copies it.
-2. **Links:** set your address in the `mailto:` E-mail link. Each button is an `<a class="link">` block. Change the `href` and the label, and copy or paste a block to add more. Renumber `01`, `02`… and bump the `--i` numbers so the staggered entrance stays in order.
+2. **Links:** each button is an `<a class="link">` block. Change the `href` and the label, and copy or paste a block to add more. Renumber `01`, `02`… and bump the `--i` numbers so the staggered entrance stays in order.
 3. **Featured release:** edit the `<a class="release">` block (link, title, kicker).
 4. **Ticker:** edit the strip at the top. Keep both copies identical so the loop is seamless.
 5. **Photos:** drop `avatar.jpg` and `cover.jpg` into `assets/` and update the two `src="assets/…svg"` paths. Square images work best. Any photo is automatically turned black and white and given extra contrast by the CSS.
