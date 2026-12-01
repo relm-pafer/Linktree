@@ -6,9 +6,9 @@
 
   <!-- ✎ EDIT: page title + description (what shows in Google / link previews) -->
   <title>reggii — Official Links</title>
-  <meta name="description" content="New music, videos, merch and tour dates from Artist Name.">
+  <meta name="description" content="New music, videos and tour dates from Artist Name.">
   <meta property="og:title" content="Artist Name">
-  <meta property="og:description" content="New music, videos, merch and tour dates.">
+  <meta property="og:description" content="New music, videos and tour dates.">
   <meta property="og:type" content="website">
   <!-- Add a 1200×630 image at assets/og.jpg, put your real domain below, then uncomment: -->
   <!-- <meta property="og:image" content="https://yourdomain.com/assets/og.jpg"> -->
@@ -18,7 +18,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Grenze+Gotisch:wght@700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Mr+Dafoe&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -54,27 +54,21 @@
 
   <main class="page">
 
-    <header class="meta reveal" style="--i:1">
-      <span>File Nº 001</span>
-      <span class="rec"><i></i>Rec <b class="timecode"><span class="tc-m"></span>:<span class="tc-s"></span></b></span>
-      <span>Est. MMXXVI</span>
-    </header>
-
     <section class="profile">
       <!-- ✎ EDIT: swap assets/avatar.svg for your photo (e.g. assets/avatar.jpg).
            Any photo gets auto-converted to gritty black & white by the CSS. -->
-      <figure class="portrait reveal" style="--i:2">
+      <figure class="portrait reveal" style="--i:1">
         <img src="assets/avatar.svg" alt="Portrait of Artist Name" width="400" height="400">
       </figure>
 
       <!-- ✎ EDIT: name — change it in BOTH the text and data-text -->
-      <h1 class="name reveal" style="--i:3" data-text="Artist Name">Artist Name</h1>
-      <p class="tagline reveal" style="--i:4">Rapper <span>·</span> Producer <span>·</span> Your City</p>
-      <p class="quote reveal" style="--i:5">“A one-line bio, a bar, or a quote goes here.”</p>
+      <h1 class="name reveal" style="--i:2" data-text="Artist Name">Artist Name</h1>
+      <p class="tagline reveal" style="--i:3">Rapper <span>·</span> Producer <span>·</span> Your City</p>
+      <p class="quote reveal" style="--i:4">“A one-line bio, a bar, or a quote goes here.”</p>
     </section>
 
     <!-- ✎ EDIT: featured release -->
-    <a class="release reveal" style="--i:6" href="https://example.com/your-new-single" target="_blank" rel="noopener">
+    <a class="release reveal" style="--i:5"href="https://example.com/your-new-single" target="_blank" rel="noopener">
       <span class="release__art">
         <img src="assets/cover.svg" alt="" width="600" height="600">
       </span>
@@ -95,38 +89,33 @@
 
     <!-- ✎ EDIT: your links. Copy/paste an <a class="link"> block to add more. -->
     <nav class="links" aria-label="Links">
-      <a class="link reveal" style="--i:7" href="https://open.spotify.com/" target="_blank" rel="noopener">
+      <a class="link reveal" style="--i:6" href="https://open.spotify.com/" target="_blank" rel="noopener">
         <span class="link__no">01</span><span class="link__label">Spotify</span><span class="link__arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="link reveal" style="--i:8" href="https://music.apple.com/" target="_blank" rel="noopener">
+      <a class="link reveal" style="--i:7" href="https://music.apple.com/" target="_blank" rel="noopener">
         <span class="link__no">02</span><span class="link__label">Apple Music</span><span class="link__arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="link reveal" style="--i:9" href="https://youtube.com/" target="_blank" rel="noopener">
+      <a class="link reveal" style="--i:8" href="https://youtube.com/" target="_blank" rel="noopener">
         <span class="link__no">03</span><span class="link__label">YouTube</span><span class="link__arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="link reveal" style="--i:10" href="https://soundcloud.com/" target="_blank" rel="noopener">
-        <span class="link__no">04</span><span class="link__label">SoundCloud</span><span class="link__arrow" aria-hidden="true">↗</span>
+      <a class="link reveal" style="--i:9" href="https://example.com/tour" target="_blank" rel="noopener">
+        <span class="link__no">04</span><span class="link__label">Tour Dates</span><span class="link__arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="link reveal" style="--i:11" href="https://example.com/merch" target="_blank" rel="noopener">
-        <span class="link__no">05</span><span class="link__label">Merch <em class="tag">Drop 02</em></span><span class="link__arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="link reveal" style="--i:12" href="https://example.com/tour" target="_blank" rel="noopener">
-        <span class="link__no">06</span><span class="link__label">Tour Dates</span><span class="link__arrow" aria-hidden="true">↗</span>
-      </a>
-      <a class="link reveal" style="--i:13" href="mailto:booking@yourdomain.com">
-        <span class="link__no">07</span><span class="link__label">Booking / Press</span><span class="link__arrow" aria-hidden="true">↗</span>
+      <!-- ✎ EDIT: your e-mail address -->
+      <a class="link reveal" style="--i:10" href="mailto:hello@yourdomain.com">
+        <span class="link__no">05</span><span class="link__label">E-mail</span><span class="link__arrow" aria-hidden="true">↗</span>
       </a>
     </nav>
 
     <!-- ✎ EDIT: socials -->
-    <ul class="socials reveal" style="--i:14">
+    <ul class="socials reveal" style="--i:11">
       <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
       <li><a href="https://x.com/" target="_blank" rel="noopener">X</a></li>
       <li><a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
     </ul>
 
-    <footer class="foot reveal" style="--i:15">
+    <footer class="foot reveal" style="--i:12">
       <span>© 2026 Artist Name</span>
       <span>All rights reserved</span>
     </footer>
