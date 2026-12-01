@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+  <!-- Placeholder cover art. Replace with your own (cover.jpg) and update index.html. -->
+  <defs>
+    <radialGradient id="spot" cx="62%" cy="38%" r="60%">
+      <stop offset="0" stop-color="#d9d6cf"/>
+      <stop offset=".18" stop-color="#8a8882"/>
+      <stop offset=".5" stop-color="#1a1a19"/>
+      <stop offset="1" stop-color="#050505"/>
+    </radialGradient>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".55"/></feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="600" height="600" fill="url(#spot)"/>
+  <rect x="34" y="34" width="532" height="532" fill="none" stroke="#f1eee8" stroke-opacity=".7" stroke-width="2"/>
+  <text x="60" y="520" fill="#f1eee8" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="150">Nº1</text>
+  <text x="62" y="92" fill="#f1eee8" fill-opacity=".75" font-family="'Courier New', monospace" font-size="20" letter-spacing="6">COVER ART</text>
+  <rect width="600" height="600" filter="url(#grain)"/>
+</svg>

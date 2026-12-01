@@ -1,0 +1,66 @@
+# Artist Links
+
+A self-hosted link-in-bio page. Dark and bone-white with a gritty film look: grain, dust, scratches, a swinging flickering bulb, drifting haze, a VHS tracking bar and a "developing photo" entrance. All of it is plain HTML + CSS. No JavaScript, no frameworks, no build step.
+
+```
+artist-links/
+├── index.html      ← your content (name, links, release)
+├── styles.css      ← design + all the animations
+├── 404.html        ← "wrong turn" page
+└── assets/
+    ├── avatar.svg  ← placeholder portrait (swap for your photo)
+    ├── cover.svg   ← placeholder cover art (swap for yours)
+    └── favicon.svg ← browser tab icon
+```
+
+## Make it yours
+
+Every spot to edit in `index.html` is marked with `✎ EDIT`.
+
+1. **Name:** find and replace `Artist Name` in `index.html` and `404.html`. In the `<h1>`, change both the text and the `data-text="…"` attribute, because the glitch effect copies it.
+2. **Links:** each button is an `<a class="link">` block. Change the `href` and the label, and copy or paste a block to add more. Renumber `01`, `02`… and bump the `--i` numbers so the staggered entrance stays in order.
+3. **Featured release:** edit the `<a class="release">` block (link, title, kicker).
+4. **Ticker:** edit the strip at the top. Keep both copies identical so the loop is seamless.
+5. **Photos:** drop `avatar.jpg` and `cover.jpg` into `assets/` and update the two `src="assets/…svg"` paths. Square images work best. Any photo is automatically turned black and white and given extra contrast by the CSS.
+6. **Favicon:** change the letter in `assets/favicon.svg`.
+
+### Tweak the look (top of `styles.css`)
+
+| Variable | What it does |
+|---|---|
+| `--bg`, `--ink` | Background black and the bone-white |
+| `--accent` | REC dot colour. Try `#b3001b` for a blood-red accent |
+| `--font-display` | The blackletter name font |
+| `--grain-opacity` | Film grain strength (`0` turns it off) |
+| `--ghost-opacity` | The giant outlined name in the background |
+
+People who turn on "Reduce motion" on their device get a still version automatically.
+
+## Preview locally
+
+Open `index.html` in a browser, or run a tiny server from this folder:
+
+```bash
+npx serve .
+```
+
+## Deploy to Vercel
+
+**Option A: GitHub (easiest, auto-redeploys on every change)**
+1. Create a new repo on GitHub and upload the contents of this folder (drag and drop works in GitHub's "Add file → Upload files").
+2. In Vercel: **Add New → Project →** import the repo.
+3. Framework preset: **Other**. Leave the build command empty and the output directory as the root. Click **Deploy**.
+
+**Option B: Vercel CLI**
+```bash
+npm i -g vercel
+```
+```bash
+vercel --prod
+```
+(Run the second command from inside this folder. The first run asks a few setup questions; the defaults are fine.)
+
+**Custom domain:** in Vercel go to Project → Settings → Domains and add `yourname.com`.
+
+### Link previews
+To get a nice image when the link is shared, add a 1200×630 `assets/og.jpg`, then uncomment the `og:image` line in `index.html` and set your real domain.

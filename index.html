@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- ✎ EDIT: page title + description (what shows in Google / link previews) -->
+  <title>Artist Name — Official Links</title>
+  <meta name="description" content="New music, videos, merch and tour dates from Artist Name.">
+  <meta property="og:title" content="Artist Name">
+  <meta property="og:description" content="New music, videos, merch and tour dates.">
+  <meta property="og:type" content="website">
+  <!-- Add a 1200×630 image at assets/og.jpg, put your real domain below, then uncomment: -->
+  <!-- <meta property="og:image" content="https://yourdomain.com/assets/og.jpg"> -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#050505">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Grenze+Gotisch:wght@700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ░░░ BACKGROUND — sits behind everything (pure CSS, see styles.css) ░░░ -->
+  <div class="scene" aria-hidden="true">
+    <div class="haze haze--a"></div>
+    <div class="haze haze--b"></div>
+    <div class="bulb"><div class="bulb__cone"></div></div>
+    <!-- ✎ EDIT: giant outlined name drifting in the background -->
+    <div class="ghost"><span>Artist Name</span><span>Artist Name</span></div>
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+  </div>
+
+  <!-- film-strip sprocket holes (desktop only) -->
+  <div class="sprockets sprockets--l" aria-hidden="true"><div></div></div>
+  <div class="sprockets sprockets--r" aria-hidden="true"><div></div></div>
+
+  <!-- ✎ EDIT: scrolling announcement strip (keep both copies identical) -->
+  <div class="ticker" aria-label="Announcements">
+    <div class="ticker__track">
+      <span>New single “Song Title” out now</span><span aria-hidden="true">✦</span>
+      <span>Stream everywhere</span><span aria-hidden="true">✦</span>
+      <span>Tour dates on sale</span><span aria-hidden="true">✦</span>
+    </div>
+    <div class="ticker__track" aria-hidden="true">
+      <span>New single “Song Title” out now</span><span>✦</span>
+      <span>Stream everywhere</span><span>✦</span>
+      <span>Tour dates on sale</span><span>✦</span>
+    </div>
+  </div>
+
+  <main class="page">
+
+    <header class="meta reveal" style="--i:1">
+      <span>File Nº 001</span>
+      <span class="rec"><i></i>Rec <b class="timecode"><span class="tc-m"></span>:<span class="tc-s"></span></b></span>
+      <span>Est. MMXXVI</span>
+    </header>
+
+    <section class="profile">
+      <!-- ✎ EDIT: swap assets/avatar.svg for your photo (e.g. assets/avatar.jpg).
+           Any photo gets auto-converted to gritty black & white by the CSS. -->
+      <figure class="portrait reveal" style="--i:2">
+        <img src="assets/avatar.svg" alt="Portrait of Artist Name" width="400" height="400">
+      </figure>
+
+      <!-- ✎ EDIT: name — change it in BOTH the text and data-text -->
+      <h1 class="name reveal" style="--i:3" data-text="Artist Name">Artist Name</h1>
+      <p class="tagline reveal" style="--i:4">Rapper <span>·</span> Producer <span>·</span> Your City</p>
+      <p class="quote reveal" style="--i:5">“A one-line bio, a bar, or a quote goes here.”</p>
+    </section>
+
+    <!-- ✎ EDIT: featured release -->
+    <a class="release reveal" style="--i:6" href="https://example.com/your-new-single" target="_blank" rel="noopener">
+      <span class="release__art">
+        <img src="assets/cover.svg" alt="" width="600" height="600">
+      </span>
+      <span class="release__body">
+        <span class="kicker">New single</span>
+        <span class="release__title">Song Title</span>
+        <span class="release__cta">Listen now <span aria-hidden="true">→</span></span>
+      </span>
+      <svg class="badge" viewBox="0 0 100 100" aria-hidden="true">
+        <defs>
+          <path id="badge-path" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/>
+        </defs>
+        <circle cx="50" cy="50" r="48"/>
+        <text><textPath href="#badge-path" textLength="230">OUT NOW ✦ OUT NOW ✦ OUT NOW ✦</textPath></text>
+        <text class="badge__star" x="50" y="50">✦</text>
+      </svg>
+    </a>
+
+    <!-- ✎ EDIT: your links. Copy/paste an <a class="link"> block to add more. -->
+    <nav class="links" aria-label="Links">
+      <a class="link reveal" style="--i:7" href="https://open.spotify.com/" target="_blank" rel="noopener">
+        <span class="link__no">01</span><span class="link__label">Spotify</span><span class="link__arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link reveal" style="--i:8" href="https://music.apple.com/" target="_blank" rel="noopener">
+        <span class="link__no">02</span><span class="link__label">Apple Music</span><span class="link__arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link reveal" style="--i:9" href="https://youtube.com/" target="_blank" rel="noopener">
+        <span class="link__no">03</span><span class="link__label">YouTube</span><span class="link__arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link reveal" style="--i:10" href="https://soundcloud.com/" target="_blank" rel="noopener">
+        <span class="link__no">04</span><span class="link__label">SoundCloud</span><span class="link__arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link reveal" style="--i:11" href="https://example.com/merch" target="_blank" rel="noopener">
+        <span class="link__no">05</span><span class="link__label">Merch <em class="tag">Drop 02</em></span><span class="link__arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link reveal" style="--i:12" href="https://example.com/tour" target="_blank" rel="noopener">
+        <span class="link__no">06</span><span class="link__label">Tour Dates</span><span class="link__arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link reveal" style="--i:13" href="mailto:booking@yourdomain.com">
+        <span class="link__no">07</span><span class="link__label">Booking / Press</span><span class="link__arrow" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+
+    <!-- ✎ EDIT: socials -->
+    <ul class="socials reveal" style="--i:14">
+      <li><a href="https://instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+      <li><a href="https://x.com/" target="_blank" rel="noopener">X</a></li>
+      <li><a href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a></li>
+    </ul>
+
+    <footer class="foot reveal" style="--i:15">
+      <span>© 2026 Artist Name</span>
+      <span>All rights reserved</span>
+    </footer>
+  </main>
+
+  <!-- ░░░ FILM OVERLAY — grain, dust, scratches, flicker on top (click-through) ░░░ -->
+  <div class="film" aria-hidden="true">
+    <div class="grain"></div>
+    <div class="dust"></div>
+    <i class="scratch"></i><i class="scratch"></i><i class="scratch"></i>
+    <div class="tracking"></div>
+    <div class="flicker"></div>
+  </div>
+
+</body>
+</html>
