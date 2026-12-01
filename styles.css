@@ -10,7 +10,7 @@
   --ink-dim: rgba(241, 238, 232, 0.55);
   --line: rgba(241, 238, 232, 0.2);
 
-  --font-display: "Mr Dafoe", "Brush Script MT", cursive;
+  --font-display: "Instrument Serif", "Times New Roman", serif;
   --font-serif: "Cormorant Garamond", "Times New Roman", serif;
   --font-mono: "Space Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
 
@@ -126,6 +126,7 @@ img { display: block; max-width: 100%; }
   display: flex;
   white-space: nowrap;
   font-family: var(--font-display);
+  font-style: italic;
   font-weight: 400;
   font-size: clamp(9rem, 34vw, 28rem);
   line-height: 1;
@@ -414,15 +415,16 @@ img { display: block; max-width: 100%; }
   50%      { transform: scale(1.06); opacity: 0.7; }
 }
 
-/* name: loose brush signature, slightly tilted, with an occasional glitch-slice */
+/* name: relaxed editorial italic, with an occasional glitch-slice */
 .name {
   position: relative;
-  margin: 0;
+  margin: 0 0 0.24em;   /* room for descenders (g, y, j) */
   font-family: var(--font-display);
+  font-style: italic;
   font-weight: 400;
-  font-size: clamp(3.9rem, 18vw, 5.9rem);
-  line-height: 1.1;
-  rotate: -4deg;
+  font-size: clamp(4.75rem, 28vw, 8rem);
+  line-height: 0.95;
+  letter-spacing: -0.01em;
   text-shadow: 0 0 28px rgba(241, 238, 232, 0.18);
 }
 .name::before,

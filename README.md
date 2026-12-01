@@ -17,7 +17,7 @@ artist-links/
 
 Every spot to edit in `index.html` is marked with `✎ EDIT`.
 
-1. **Name:** find and replace `Artist Name` in `index.html` and `404.html`. In the `<h1>`, change both the text and the `data-text="…"` attribute, because the glitch effect copies it.
+1. **Name:** it's set to `reggii`. To change it, find and replace `reggii` in `index.html` and `404.html`. In the `<h1>`, change both the text and the `data-text="…"` attribute, because the glitch effect copies it.
 2. **Links:** set your address in the `mailto:` E-mail link. Each button is an `<a class="link">` block. Change the `href` and the label, and copy or paste a block to add more. Renumber `01`, `02`… and bump the `--i` numbers so the staggered entrance stays in order.
 3. **Featured release:** edit the `<a class="release">` block (link, title, kicker).
 4. **Ticker:** edit the strip at the top. Keep both copies identical so the loop is seamless.
@@ -29,7 +29,7 @@ Every spot to edit in `index.html` is marked with `✎ EDIT`.
 | Variable | What it does |
 |---|---|
 | `--bg`, `--ink` | Background black and the bone-white |
-| `--font-display` | The brush-script name font (Mr Dafoe) |
+| `--font-display` | The name font (Instrument Serif italic) |
 | `--grain-opacity` | Film grain strength (`0` turns it off) |
 | `--ghost-opacity` | The giant outlined name in the background |
 
