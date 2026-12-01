@@ -21,7 +21,7 @@ Every spot to edit in `index.html` is marked with `✎ EDIT`.
 2. **Links:** each button is an `<a class="link">` block. Change the `href` and the label, and copy or paste a block to add more. Renumber `01`, `02`… and bump the `--i` numbers so the staggered entrance stays in order.
 3. **Featured release:** edit the `<a class="release">` block (link, title, kicker).
 4. **Photos:** the background photo is `assets/hero.webp` (landscape works best; the page keeps the upper-middle of the shot, where a face usually is, in frame). For a new release, replace `assets/cover.jpg` (square). Both are automatically turned black and white by the CSS.
-5. **Favicon:** change the letter in `assets/favicon.svg`.
+5. **Favicon:** `assets/favicon.svg` is a lowercase "r" in the heading font.
 
 ### Tweak the look (top of `styles.css`)
 
