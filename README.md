@@ -18,7 +18,7 @@ artist-links/
 Every spot to edit in `index.html` is marked with `✎ EDIT`.
 
 1. **Name:** it's set to `reggii`. To change it, find and replace `reggii` in `index.html` and `404.html`. In the `<h1>`, change both the text and the `data-text="…"` attribute, because the glitch effect copies it.
-2. **Links:** each button is an `<a class="link">` block. Change the `href` and the label, and copy or paste a block to add more. Renumber `01`, `02`… and bump the `--i` numbers so the staggered entrance stays in order.
+2. **Links:** each button is an `<a class="link">` block. Change the `href` and the label, and copy or paste a block to add more. Each button starts with a small inline SVG logo in `<span class="link__icon">` (Spotify and YouTube come from [Simple Icons](https://simpleicons.org), CC0). Bump the `--i` numbers so the staggered entrance stays in order.
 3. **Featured release:** edit the `<a class="release">` block (link, title, kicker).
 4. **Photos:** the background photo is `assets/hero.webp` (landscape works best; the page keeps the upper-middle of the shot, where a face usually is, in frame). For a new release, replace `assets/cover.jpg` (square). The background photo is turned black and white by the CSS; the release cover keeps its original colours.
 5. **Favicon:** `assets/favicon.svg` is a lowercase "r" in the heading font.
