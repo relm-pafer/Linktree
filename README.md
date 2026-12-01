@@ -1,6 +1,6 @@
 # Artist Links
 
-A self-hosted link-in-bio page. Dark and bone-white with a gritty film look: grain, dust, scratches, a swinging flickering bulb, drifting haze, a VHS tracking bar and a "developing photo" entrance. All of it is plain HTML + CSS. No JavaScript, no frameworks, no build step.
+A self-hosted link-in-bio page. Dark and bone-white with a gritty film look: grain, dust, a swinging flickering bulb, drifting haze, a VHS tracking bar and a "developing photo" entrance. All of it is plain HTML + CSS. No JavaScript, no frameworks, no build step.
 
 ```
 artist-links/

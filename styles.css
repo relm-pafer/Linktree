@@ -247,54 +247,6 @@ img { display: block; max-width: 100%; }
   87%  { opacity: 0; }
 }
 
-/* vertical film scratches */
-.scratch {
-  position: absolute;
-  top: -5%;
-  left: 0;
-  width: 1px;
-  height: 110%;
-  background: linear-gradient(to bottom,
-    transparent 0%,
-    rgba(255, 255, 255, 0.55) 12%,
-    rgba(255, 255, 255, 0.18) 45%,
-    rgba(255, 255, 255, 0.5) 78%,
-    transparent 100%);
-  opacity: 0;
-  animation: scratch-a 6s steps(1, end) infinite;
-}
-.scratch:nth-of-type(2) { width: 2px; animation-name: scratch-b; animation-duration: 9.5s; }
-.scratch:nth-of-type(3) { animation-name: scratch-c; animation-duration: 13s; }
-
-@keyframes scratch-a {
-  0%   { opacity: 0;    transform: translateX(18vw); }
-  4%   { opacity: 0.6;  transform: translateX(18.3vw); }
-  6%   { opacity: 0.25; transform: translateX(17.9vw); }
-  8%   { opacity: 0.55; transform: translateX(18.1vw); }
-  10%  { opacity: 0; }
-  52%  { opacity: 0;    transform: translateX(83vw); }
-  54%  { opacity: 0.45; transform: translateX(83.4vw); }
-  57%  { opacity: 0.2;  transform: translateX(82.8vw); }
-  59%  { opacity: 0; }
-}
-@keyframes scratch-b {
-  0%   { opacity: 0;    transform: translateX(64vw); }
-  22%  { opacity: 0.35; transform: translateX(64vw); }
-  24%  { opacity: 0.1;  transform: translateX(64.5vw); }
-  26%  { opacity: 0.4;  transform: translateX(63.7vw); }
-  29%  { opacity: 0; }
-  80%  { opacity: 0;    transform: translateX(7vw); }
-  81%  { opacity: 0.5;  transform: translateX(7vw); }
-  84%  { opacity: 0; }
-}
-@keyframes scratch-c {
-  0%   { opacity: 0;    transform: translateX(41vw); }
-  35%  { opacity: 0.3;  transform: translateX(41vw); }
-  36%  { opacity: 0.6;  transform: translateX(41.2vw); }
-  38%  { opacity: 0.15; transform: translateX(40.6vw); }
-  41%  { opacity: 0; }
-}
-
 /* VHS tracking bar rolling down now and then */
 .tracking {
   position: absolute;
@@ -682,5 +634,5 @@ img { display: block; max-width: 100%; }
     animation: none !important;
     transition: none !important;
   }
-  .dust, .scratch, .tracking, .flicker { display: none; }
+  .dust, .tracking, .flicker { display: none; }
 }
