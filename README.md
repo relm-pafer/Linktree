@@ -8,7 +8,7 @@ artist-links/
 ├── styles.css      ← design + all the animations
 ├── 404.html        ← "wrong turn" page
 └── assets/
-    ├── avatar.svg  ← placeholder portrait (swap for your photo)
+    ├── hero.webp   ← background photo behind the name
     ├── cover.jpg   ← cover art for the featured release
     └── favicon.svg ← browser tab icon
 ```
@@ -21,7 +21,7 @@ Every spot to edit in `index.html` is marked with `✎ EDIT`.
 2. **Links:** each button is an `<a class="link">` block. Change the `href` and the label, and copy or paste a block to add more. Renumber `01`, `02`… and bump the `--i` numbers so the staggered entrance stays in order.
 3. **Featured release:** edit the `<a class="release">` block (link, title, kicker).
 4. **Ticker:** edit the strip at the top. Keep both copies identical so the loop is seamless.
-5. **Photos:** drop your photo into `assets/` (e.g. `avatar.jpg`) and update the `src="assets/avatar.svg"` path. For a new release, replace `assets/cover.jpg`. Square images work best. Any photo is automatically turned black and white and given extra contrast by the CSS.
+5. **Photos:** the background photo is `assets/hero.webp` (landscape works best; the page keeps the upper-middle of the shot, where a face usually is, in frame). For a new release, replace `assets/cover.jpg` (square). Both are automatically turned black and white by the CSS.
 6. **Favicon:** change the letter in `assets/favicon.svg`.
 
 ### Tweak the look (top of `styles.css`)
@@ -32,6 +32,7 @@ Every spot to edit in `index.html` is marked with `✎ EDIT`.
 | `--font-display` | The name font (Instrument Serif italic) |
 | `--grain-opacity` | Film grain strength (`0` turns it off) |
 | `--ghost-opacity` | The giant outlined name in the background |
+| `--hero-opacity` | How strong the background photo is (`0.8` default) |
 
 People who turn on "Reduce motion" on their device get a still version automatically.
 

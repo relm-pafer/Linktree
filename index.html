@@ -33,6 +33,11 @@
     <div class="vignette"></div>
   </div>
 
+  <!-- ✎ EDIT: background photo — fades into the black, scrolls with the page -->
+  <div class="hero" aria-hidden="true">
+    <img src="assets/hero.webp" alt="" width="2000" height="1125" fetchpriority="high">
+  </div>
+
   <!-- film-strip sprocket holes (desktop only) -->
   <div class="sprockets sprockets--l" aria-hidden="true"><div></div></div>
   <div class="sprockets sprockets--r" aria-hidden="true"><div></div></div>
@@ -52,19 +57,13 @@
   <main class="page">
 
     <section class="profile">
-      <!-- ✎ EDIT: swap assets/avatar.svg for your photo (e.g. assets/avatar.jpg).
-           Any photo gets auto-converted to gritty black & white by the CSS. -->
-      <figure class="portrait reveal" style="--i:1">
-        <img src="assets/avatar.svg" alt="Portrait of reggii" width="400" height="400">
-      </figure>
-
       <!-- ✎ EDIT: name — change it in BOTH the text and data-text -->
-      <h1 class="name reveal" style="--i:2" data-text="reggii">reggii</h1>
-      <p class="tagline reveal" style="--i:3">Rapper <span>·</span> Producer</p>
+      <h1 class="name reveal" style="--i:1" data-text="reggii">reggii</h1>
+      <p class="tagline reveal" style="--i:2">Rapper <span>·</span> Producer</p>
     </section>
 
     <!-- ✎ EDIT: featured release -->
-    <a class="release reveal" style="--i:4" href="https://www.youtube.com/watch?v=3Qdl4Xs__bo" target="_blank" rel="noopener">
+    <a class="release reveal" style="--i:3" href="https://www.youtube.com/watch?v=3Qdl4Xs__bo" target="_blank" rel="noopener">
       <span class="release__art">
         <img src="assets/cover.jpg" alt="" width="500" height="500">
       </span>
@@ -85,25 +84,25 @@
 
     <!-- ✎ EDIT: your links. Copy/paste an <a class="link"> block to add more. -->
     <nav class="links" aria-label="Links">
-      <a class="link reveal" style="--i:5" href="https://open.spotify.com/artist/6KdWrCdy1sdWBZtNsLj6RV" target="_blank" rel="noopener">
+      <a class="link reveal" style="--i:4" href="https://open.spotify.com/artist/6KdWrCdy1sdWBZtNsLj6RV" target="_blank" rel="noopener">
         <span class="link__no">01</span><span class="link__label">Spotify</span><span class="link__arrow" aria-hidden="true">↗</span>
       </a>
-      <a class="link reveal" style="--i:6" href="https://www.youtube.com/@reggiislab" target="_blank" rel="noopener">
+      <a class="link reveal" style="--i:5" href="https://www.youtube.com/@reggiislab" target="_blank" rel="noopener">
         <span class="link__no">02</span><span class="link__label">YouTube</span><span class="link__arrow" aria-hidden="true">↗</span>
       </a>
       <!-- ✎ EDIT: your e-mail address -->
-      <a class="link reveal" style="--i:7" href="mailto:reggii.beats@gmail.com">
+      <a class="link reveal" style="--i:6" href="mailto:reggii.beats@gmail.com">
         <span class="link__no">03</span><span class="link__label">E-mail</span><span class="link__arrow" aria-hidden="true">↗</span>
       </a>
     </nav>
 
     <!-- ✎ EDIT: socials -->
-    <ul class="socials reveal" style="--i:8">
+    <ul class="socials reveal" style="--i:7">
       <li><a href="https://www.instagram.com/reggii.mp3/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://www.youtube.com/@reggiislab" target="_blank" rel="noopener">YouTube</a></li>
     </ul>
 
-    <footer class="foot reveal" style="--i:9">
+    <footer class="foot reveal" style="--i:8">
       <span>© 2026 reggii</span>
       <span>All rights reserved</span>
     </footer>
