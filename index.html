@@ -45,25 +45,37 @@
       <h1 class="name reveal" style="--i:1" data-text="reggii">reggii</h1>
     </section>
 
-    <!-- ✎ EDIT: featured release -->
-    <a class="release reveal" style="--i:2" href="https://youtu.be/PC9QdDt3X-c" target="_blank" rel="noopener">
-      <span class="release__art">
-        <img src="assets/cover.jpg" alt="" width="600" height="600">
-      </span>
-      <span class="release__body">
-        <span class="kicker">New single</span>
-        <span class="release__title">Grief</span>
-        <span class="release__cta">Listen now <span aria-hidden="true">→</span></span>
-      </span>
-      <svg class="badge" viewBox="0 0 100 100" aria-hidden="true">
-        <defs>
-          <path id="badge-path" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/>
-        </defs>
-        <circle cx="50" cy="50" r="48"/>
-        <text><textPath href="#badge-path" textLength="230">OUT NOW ✦ OUT NOW ✦ OUT NOW ✦</textPath></text>
-        <text class="badge__star" x="50" y="50">✦</text>
-      </svg>
-    </a>
+    <!-- ✎ EDIT: featured release. Click the card to open the menu of services.
+         Add a service by copying an <li> below; --j staggers the rows as they open. -->
+    <details class="release reveal" style="--i:2">
+      <summary class="release__head">
+        <span class="release__art">
+          <img src="assets/cover.jpg" alt="" width="500" height="500">
+        </span>
+        <span class="release__body">
+          <span class="kicker">New single</span>
+          <span class="release__title">Money</span>
+          <span class="release__cta">Listen now <span class="release__chev" aria-hidden="true">↓</span></span>
+        </span>
+        <svg class="badge" viewBox="0 0 100 100" aria-hidden="true">
+          <defs>
+            <path id="badge-path" d="M50,50 m-37,0 a37,37 0 1,1 74,0 a37,37 0 1,1 -74,0"/>
+          </defs>
+          <circle cx="50" cy="50" r="48"/>
+          <text><textPath href="#badge-path" textLength="230">PRE-SAVE ✦ PRE-SAVE ✦ PRE-SAVE ✦</textPath></text>
+          <text class="badge__star" x="50" y="50">✦</text>
+        </svg>
+      </summary>
+
+      <ul class="dsp" aria-label="Listen to Money">
+        <!-- PRE-SAVE SERVICES GO HERE (links from reggii.ffm.to/money) -->
+        <li style="--j:0">
+          <a class="link link--dsp" href="https://youtu.be/3Qdl4Xs__bo" target="_blank" rel="noopener">
+            <span class="link__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></span><span class="link__label">YouTube</span><span class="link__action">Watch video ↗</span>
+          </a>
+        </li>
+      </ul>
+    </details>
 
     <!-- ✎ EDIT: your links. Copy/paste an <a class="link"> block to add more. -->
     <nav class="links" aria-label="Links">

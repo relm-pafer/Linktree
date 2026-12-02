@@ -292,21 +292,29 @@ img { display: block; max-width: 100%; }
   color: rgba(241, 238, 232, 0.8);
 }
 
-/* ---------- featured release ---------- */
+/* ---------- featured release: click the card to open the listen / pre-save menu ---------- */
 .release {
   position: relative;
+  margin: 2.5rem 0 1.25rem;
+  border: 1px solid var(--line);
+  background: linear-gradient(135deg, rgba(241, 238, 232, 0.07), rgba(241, 238, 232, 0.01) 60%);
+  transition: border-color 0.3s, background-color 0.3s;
+  interpolate-size: allow-keywords;          /* lets the menu height animate where supported */
+}
+.release:hover,
+.release[open] { border-color: var(--ink); background-color: rgba(241, 238, 232, 0.03); }
+
+.release__head {
   display: grid;
   grid-template-columns: 6.25rem 1fr;
   gap: 1rem;
   align-items: center;
-  margin: 2.5rem 0 1.25rem;
   padding: 0.7rem;
-  border: 1px solid var(--line);
-  background: linear-gradient(135deg, rgba(241, 238, 232, 0.07), rgba(241, 238, 232, 0.01) 60%);
-  text-decoration: none;
-  transition: border-color 0.3s, background-color 0.3s;
+  cursor: pointer;
+  list-style: none;                          /* hide the default ▸ marker */
 }
-.release:hover { border-color: var(--ink); background-color: rgba(241, 238, 232, 0.03); }
+.release__head::-webkit-details-marker { display: none; }
+.release__head:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
 
 .release__art { overflow: hidden; aspect-ratio: 1; }
 .release__art img {
@@ -315,7 +323,7 @@ img { display: block; max-width: 100%; }
   object-fit: cover;
   transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
-.release:hover .release__art img { transform: scale(1.07); }
+.release__head:hover .release__art img { transform: scale(1.07); }
 
 .release__body { display: flex; flex-direction: column; align-items: flex-start; min-width: 0; }
 .kicker {
@@ -336,10 +344,36 @@ img { display: block; max-width: 100%; }
   padding-bottom: 0.25rem;
   border-bottom: 1px solid currentColor;
 }
-.release__cta span { display: inline-block; transition: transform 0.3s; }
-.release:hover .release__cta span { transform: translateX(4px); }
+.release__chev { display: inline-block; transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); }
+.release__head:hover .release__chev { transform: translateY(2px); }
+.release[open] .release__chev { transform: rotate(180deg); }
 
-/* spinning "OUT NOW" stamp */
+/* the menu */
+.dsp {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0 0.7rem 0.7rem;
+  list-style: none;
+}
+.release[open] .dsp li {
+  animation: dsp-in 0.5s cubic-bezier(0.2, 0.65, 0.2, 1) both;
+  animation-delay: calc(var(--j, 0) * 60ms + 60ms);
+}
+@keyframes dsp-in {
+  from { opacity: 0; transform: translateY(-6px); }
+}
+/* smooth open/close height in browsers that support it; others just snap open */
+@supports selector(::details-content) {
+  .release::details-content {
+    block-size: 0;
+    overflow: hidden;
+    transition: block-size 0.45s cubic-bezier(0.2, 0.65, 0.2, 1), content-visibility 0.45s allow-discrete;
+  }
+  .release[open]::details-content { block-size: auto; }
+}
+
+/* spinning stamp ("PRE-SAVE" / "OUT NOW") */
 .badge {
   position: absolute;
   top: -2.1rem;
@@ -409,6 +443,12 @@ img { display: block; max-width: 100%; }
 }
 
 .link__arrow { transition: transform 0.3s; }
+
+.link--dsp { padding: 0.8rem 0.9rem; font-size: 0.74rem; grid-template-columns: 1.6rem 1fr auto; }
+.link--dsp .link__icon { width: 1.15rem; height: 1.15rem; }
+.link__action { font-weight: 400; font-size: 0.6rem; letter-spacing: 0.18em; color: var(--ink-dim); transition: color 0.3s; }
+.link:hover .link__action,
+.link:focus-visible .link__action { color: inherit; }
 .link:hover .link__arrow { transform: translate(3px, -3px); }
 
 .tag {
