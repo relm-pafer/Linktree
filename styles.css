@@ -346,7 +346,8 @@ img { display: block; max-width: 100%; }
 }
 .release__chev { display: inline-block; transition: transform 0.35s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .release__head:hover .release__chev { transform: translateY(2px); }
-.release[open] .release__chev { transform: rotate(180deg); }
+.release[open] .release__chev,
+.bio[open] .release__chev { transform: rotate(180deg); }
 
 /* the menu */
 .dsp {
@@ -365,12 +366,14 @@ img { display: block; max-width: 100%; }
 }
 /* smooth open/close height in browsers that support it; others just snap open */
 @supports selector(::details-content) {
-  .release::details-content {
+  .release::details-content,
+  .bio::details-content {
     block-size: 0;
     overflow: hidden;
     transition: block-size 0.45s cubic-bezier(0.2, 0.65, 0.2, 1), content-visibility 0.45s allow-discrete;
   }
-  .release[open]::details-content { block-size: auto; }
+  .release[open]::details-content,
+  .bio[open]::details-content { block-size: auto; }
 }
 
 /* spinning stamp ("PRE-SAVE" / "OUT NOW") */
@@ -464,6 +467,47 @@ img { display: block; max-width: 100%; }
 .link:hover .tag { background: var(--bg); color: var(--ink); animation: none; }
 
 /* ---------- socials ---------- */
+/* ---------- bio (tap to read more) ---------- */
+.bio {
+  margin-top: 1.25rem;
+  border: 1px solid var(--line);
+  background: linear-gradient(135deg, rgba(241, 238, 232, 0.05), rgba(241, 238, 232, 0.01) 60%);
+  transition: border-color 0.3s, background-color 0.3s;
+  interpolate-size: allow-keywords;
+}
+.bio:hover,
+.bio[open] { border-color: var(--ink); background-color: rgba(241, 238, 232, 0.03); }
+
+.bio__head {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1rem 1.1rem 1.05rem;
+  cursor: pointer;
+  list-style: none;
+}
+.bio__head::-webkit-details-marker { display: none; }
+.bio__head:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+.bio__head:hover .release__chev { transform: translateY(2px); }
+.bio[open] .bio__head:hover .release__chev { transform: rotate(180deg); }
+
+.bio__lede {
+  margin: 0.4rem 0 0.8rem;
+  font: italic 500 clamp(1.3rem, 5.6vw, 1.55rem)/1.15 var(--font-serif);
+}
+
+.bio__body {
+  margin: 0 1.1rem;
+  padding: 0.95rem 0 1.15rem;
+  border-top: 1px solid var(--line);
+  font: 500 1.12rem/1.5 var(--font-serif);
+  color: rgba(241, 238, 232, 0.86);
+}
+.bio__body p { margin: 0; }
+.bio__body p + p { margin-top: 0.7rem; }
+.bio__body cite { font-style: italic; color: var(--ink); }
+.bio[open] .bio__body { animation: dsp-in 0.5s cubic-bezier(0.2, 0.65, 0.2, 1) 0.06s both; }
+
 .socials {
   display: flex;
   flex-wrap: wrap;

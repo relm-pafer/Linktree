@@ -18,7 +18,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@1,500;1,600&family=Instrument+Serif:ital@1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500;1,600&family=Instrument+Serif:ital@1&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -96,8 +96,22 @@
       </a>
     </nav>
 
+    <!-- ✎ EDIT: bio. The first line shows on the card; the rest opens when tapped. -->
+    <details class="bio reveal" style="--i:6">
+      <summary class="bio__head">
+        <span class="kicker">Bio</span>
+        <span class="bio__lede">Rapper/producer from Tallinn, Estonia</span>
+        <span class="release__cta">Read more <span class="release__chev" aria-hidden="true">↓</span></span>
+      </summary>
+      <div class="bio__body">
+        <p>Grew up in Lasnamäe. Started rapping around 2012 and making beats in 2014.</p>
+        <p>Was involved with Hanf Kung in the early days of the group, delivering additional vocals on the <cite>Kuupoest Baltijaamani</cite> mixtape as well as performing on tours.</p>
+        <p>Produced beats on Kozinak’s first album <cite>I.S.I.S</cite> as well as on Bad Art’s <cite>Pealik</cite>.</p>
+      </div>
+    </details>
+
     <!-- ✎ EDIT: socials -->
-    <ul class="socials reveal" style="--i:6">
+    <ul class="socials reveal" style="--i:7">
       <li><a href="https://www.instagram.com/reggii.mp3/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://www.youtube.com/@reggiislab" target="_blank" rel="noopener">YouTube</a></li>
     </ul>
