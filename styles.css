@@ -403,6 +403,7 @@ img { display: block; max-width: 100%; }
   margin-top: 1.4rem;
 }
 .icon {
+  --brand: var(--ink);
   position: relative;
   isolation: isolate;
   display: grid;
@@ -411,24 +412,29 @@ img { display: block; max-width: 100%; }
   height: 3rem;
   border: 1px solid var(--line);
   background: rgba(5, 5, 5, 0.55);
-  color: var(--ink);
+  color: var(--brand);
   overflow: hidden;
-  transition: color 0.3s, border-color 0.3s;
+  transition: border-color 0.3s;
 }
 .icon svg { width: 1.3rem; height: 1.3rem; }
-/* white fill rising from the bottom on hover, icon flips to black */
+/* ✎ EDIT: icon colours (official brand colours; e-mail has none, so it gets a blue) */
+.icon--spotify   { --brand: #1ed760; }
+.icon--youtube   { --brand: #ff0000; }
+.icon--instagram { --brand: #ff0069; }   /* the icon itself uses Instagram's gradient */
+.icon--mail      { --brand: #4da3ff; }
+/* on hover a tint of the icon's colour rises from the bottom and the border takes the colour */
 .icon::before {
   content: "";
   position: absolute;
   inset: 0;
   z-index: -1;
-  background: var(--ink);
+  background: color-mix(in srgb, var(--brand) 18%, transparent);
   transform: scaleY(0);
   transform-origin: bottom;
   transition: transform 0.4s cubic-bezier(0.7, 0, 0.2, 1);
 }
 .icon:hover,
-.icon:focus-visible { color: var(--bg); border-color: var(--ink); }
+.icon:focus-visible { border-color: var(--brand); }
 .icon:hover::before,
 .icon:focus-visible::before { transform: scaleY(1); }
 
