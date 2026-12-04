@@ -395,8 +395,44 @@ img { display: block; max-width: 100%; }
 .badge .badge__star { font-size: 14px; text-anchor: middle; dominant-baseline: central; }
 @keyframes spin { to { transform: rotate(360deg); } }
 
-/* ---------- links ---------- */
-.links { display: grid; gap: 0.6rem; }
+/* ---------- icon links under the name ---------- */
+.icons {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 1.4rem;
+}
+.icon {
+  position: relative;
+  isolation: isolate;
+  display: grid;
+  place-items: center;
+  width: 3rem;                 /* comfortable tap target */
+  height: 3rem;
+  border: 1px solid var(--line);
+  background: rgba(5, 5, 5, 0.55);
+  color: var(--ink);
+  overflow: hidden;
+  transition: color 0.3s, border-color 0.3s;
+}
+.icon svg { width: 1.3rem; height: 1.3rem; }
+/* white fill rising from the bottom on hover, icon flips to black */
+.icon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--ink);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.4s cubic-bezier(0.7, 0, 0.2, 1);
+}
+.icon:hover,
+.icon:focus-visible { color: var(--bg); border-color: var(--ink); }
+.icon:hover::before,
+.icon:focus-visible::before { transform: scaleY(1); }
+
+/* ---------- link buttons (release menu rows, 404 page) ---------- */
 
 .link {
   position: relative;
@@ -466,7 +502,6 @@ img { display: block; max-width: 100%; }
 @keyframes tag-blink { 50% { opacity: 0.35; } }
 .link:hover .tag { background: var(--bg); color: var(--ink); animation: none; }
 
-/* ---------- socials ---------- */
 /* ---------- bio (tap to read more) ---------- */
 .bio {
   margin-top: 1.25rem;
@@ -507,29 +542,6 @@ img { display: block; max-width: 100%; }
 .bio__body p + p { margin-top: 0.7rem; }
 .bio__body cite { font-style: italic; color: var(--ink); }
 .bio[open] .bio__body { animation: dsp-in 0.5s cubic-bezier(0.2, 0.65, 0.2, 1) 0.06s both; }
-
-.socials {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 0.25rem 1.4rem;
-  margin: 2.25rem 0 0;
-  padding: 0;
-  list-style: none;
-  font: 400 0.66rem/1 var(--font-mono);
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-}
-.socials a {
-  display: inline-block;
-  padding: 0.6rem 0 0.35rem;
-  color: var(--ink-dim);
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: color 0.25s, border-color 0.25s;
-}
-.socials a:hover,
-.socials a:focus-visible { color: var(--ink); border-color: currentColor; }
 
 /* ---------- 404 page bits ---------- */
 .lost {
