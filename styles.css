@@ -414,7 +414,9 @@ img { display: block; max-width: 100%; }
   background: rgba(5, 5, 5, 0.55);
   color: var(--brand);
   overflow: hidden;
-  transition: border-color 0.3s;
+  /* ✎ EDIT: how muted the colours are at rest (1 = full colour); hover shows them in full */
+  filter: saturate(0.7) brightness(0.9);
+  transition: border-color 0.3s, filter 0.3s;
 }
 .icon svg { width: 1.3rem; height: 1.3rem; }
 /* ✎ EDIT: icon colours (official brand colours; e-mail has none, so it gets a blue) */
@@ -434,7 +436,7 @@ img { display: block; max-width: 100%; }
   transition: transform 0.4s cubic-bezier(0.7, 0, 0.2, 1);
 }
 .icon:hover,
-.icon:focus-visible { border-color: var(--brand); }
+.icon:focus-visible { border-color: var(--brand); filter: none; }
 .icon:hover::before,
 .icon:focus-visible::before { transform: scaleY(1); }
 
